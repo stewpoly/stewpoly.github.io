@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.RAIL = {
- "updated": "2026-12-18 22:00",
+ "updated": "2026-12-19 07:00",
  "reel": "https://www.instagram.com/reel/DflvBufDDwJ/",
  "orders": [
   {
@@ -13,12 +13,6 @@ window.RAIL = {
    "id": "18169610188484851",
    "username": "itskavika",
    "text": "YAYA THANK YOU!!!",
-   "likes": 1
-  },
-  {
-   "id": "18156169675531885",
-   "username": "hans_left_pinky_toe",
-   "text": "Day one of asking for a cake with the letter J with stars and blue frosting",
    "likes": 1
   },
   {
