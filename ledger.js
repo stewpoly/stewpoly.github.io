@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2026-12-29 22:00",
+ "updated": "2026-12-30 07:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -91,6 +91,26 @@ window.LEDGER = {
    "code": "DflvBufDDwJ",
    "label": "Reel 18",
    "url": "https://www.instagram.com/reel/DflvBufDDwJ/"
+  },
+  {
+   "code": "DhfKeVjRIVA",
+   "label": "Reel 19",
+   "url": "https://www.instagram.com/reel/DhfKeVjRIVA/"
+  },
+  {
+   "code": "DhfzcCrhVZZ",
+   "label": "Reel 20",
+   "url": "https://www.instagram.com/reel/DhfzcCrhVZZ/"
+  },
+  {
+   "code": "Dhg19X0xFGu",
+   "label": "Reel 21",
+   "url": "https://www.instagram.com/reel/Dhg19X0xFGu/"
+  },
+  {
+   "code": "DhiOul2oSTL",
+   "label": "Reel 22",
+   "url": "https://www.instagram.com/reel/DhiOul2oSTL/"
   }
  ],
  "guests": [
@@ -501,6 +521,17 @@ window.LEDGER = {
    ],
    "first": "2026-10-28 04:39",
    "last": "2026-10-28 04:40",
+   "served": []
+  },
+  {
+   "name": "wasutk1638",
+   "visits": 1,
+   "comments": 3,
+   "reels": [
+    "DhfKeVjRIVA"
+   ],
+   "first": "2026-12-28 21:31",
+   "last": "2026-12-28 21:32",
    "served": []
   },
   {
@@ -3218,6 +3249,50 @@ window.LEDGER = {
    ],
    "first": "2026-11-15 22:30",
    "last": "2026-11-15 22:30",
+   "served": []
+  },
+  {
+   "name": "ojingeoddong",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhfKeVjRIVA"
+   ],
+   "first": "2026-12-28 19:04",
+   "last": "2026-12-28 19:04",
+   "served": []
+  },
+  {
+   "name": "wkwkekk2",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhfKeVjRIVA"
+   ],
+   "first": "2026-12-28 20:19",
+   "last": "2026-12-28 20:19",
+   "served": []
+  },
+  {
+   "name": "gecko.8073282",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhfzcCrhVZZ"
+   ],
+   "first": "2026-12-29 01:24",
+   "last": "2026-12-29 01:24",
+   "served": []
+  },
+  {
+   "name": "_wenn.0",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhfzcCrhVZZ"
+   ],
+   "first": "2026-12-29 01:36",
+   "last": "2026-12-29 01:36",
    "served": []
   }
  ]
