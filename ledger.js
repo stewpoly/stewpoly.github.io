@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2026-12-30 22:00",
+ "updated": "2026-12-31 07:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -121,6 +121,11 @@ window.LEDGER = {
    "code": "DhjqOzXg63D",
    "label": "Reel 24",
    "url": "https://www.instagram.com/reel/DhjqOzXg63D/"
+  },
+  {
+   "code": "Dhk4UT3Jci5",
+   "label": "Reel 25",
+   "url": "https://www.instagram.com/reel/Dhk4UT3Jci5/"
   }
  ],
  "guests": [
@@ -523,6 +528,18 @@ window.LEDGER = {
    "served": []
   },
   {
+   "name": "_wenn.0",
+   "visits": 2,
+   "comments": 2,
+   "reels": [
+    "DhfzcCrhVZZ",
+    "Dhk4UT3Jci5"
+   ],
+   "first": "2026-12-29 01:36",
+   "last": "2026-12-31 01:18",
+   "served": []
+  },
+  {
    "name": "ayazzsafak",
    "visits": 1,
    "comments": 11,
@@ -553,6 +570,17 @@ window.LEDGER = {
    ],
    "first": "2026-10-27 19:13",
    "last": "2026-10-27 19:14",
+   "served": []
+  },
+  {
+   "name": "choi_onyou_13",
+   "visits": 1,
+   "comments": 2,
+   "reels": [
+    "Dhk4UT3Jci5"
+   ],
+   "first": "2026-12-31 00:21",
+   "last": "2026-12-31 00:26",
    "served": []
   },
   {
@@ -3295,17 +3323,6 @@ window.LEDGER = {
    "served": []
   },
   {
-   "name": "_wenn.0",
-   "visits": 1,
-   "comments": 1,
-   "reels": [
-    "DhfzcCrhVZZ"
-   ],
-   "first": "2026-12-29 01:36",
-   "last": "2026-12-29 01:36",
-   "served": []
-  },
-  {
    "name": "cloudfourcuts",
    "visits": 1,
    "comments": 1,
@@ -3347,6 +3364,28 @@ window.LEDGER = {
    ],
    "first": "2026-12-30 15:29",
    "last": "2026-12-30 15:29",
+   "served": []
+  },
+  {
+   "name": "xeuxhdisjf",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "Dhk4UT3Jci5"
+   ],
+   "first": "2026-12-31 00:32",
+   "last": "2026-12-31 00:32",
+   "served": []
+  },
+  {
+   "name": "opnion54",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "Dhk4UT3Jci5"
+   ],
+   "first": "2026-12-31 03:43",
+   "last": "2026-12-31 03:43",
    "served": []
   }
  ]
