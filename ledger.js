@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2026-12-30 12:00",
+ "updated": "2026-12-30 17:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -116,6 +116,11 @@ window.LEDGER = {
    "code": "DhjPEe0RtyB",
    "label": "Reel 23",
    "url": "https://www.instagram.com/reel/DhjPEe0RtyB/"
+  },
+  {
+   "code": "DhjqOzXg63D",
+   "label": "Reel 24",
+   "url": "https://www.instagram.com/reel/DhjqOzXg63D/"
   }
  ],
  "guests": [
@@ -3298,6 +3303,50 @@ window.LEDGER = {
    ],
    "first": "2026-12-29 01:36",
    "last": "2026-12-29 01:36",
+   "served": []
+  },
+  {
+   "name": "cloudfourcuts",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhjPEe0RtyB"
+   ],
+   "first": "2026-12-30 12:24",
+   "last": "2026-12-30 12:24",
+   "served": []
+  },
+  {
+   "name": "iyejun562",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhjPEe0RtyB"
+   ],
+   "first": "2026-12-30 14:14",
+   "last": "2026-12-30 14:14",
+   "served": []
+  },
+  {
+   "name": "iamrecon_1234",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhjPEe0RtyB"
+   ],
+   "first": "2026-12-30 15:11",
+   "last": "2026-12-30 15:11",
+   "served": []
+  },
+  {
+   "name": "c_woo_kkk",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhjqOzXg63D"
+   ],
+   "first": "2026-12-30 15:29",
+   "last": "2026-12-30 15:29",
    "served": []
   }
  ]
