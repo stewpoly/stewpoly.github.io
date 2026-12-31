@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2026-12-31 12:00",
+ "updated": "2026-12-31 17:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -3391,6 +3391,72 @@ window.LEDGER = {
    ],
    "first": "2026-12-31 03:43",
    "last": "2026-12-31 03:43",
+   "served": []
+  },
+  {
+   "name": "anya.taylor_joy.best0416",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 13:20",
+   "last": "2026-12-31 13:20",
+   "served": []
+  },
+  {
+   "name": "taeparktaehyun",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 14:08",
+   "last": "2026-12-31 14:08",
+   "served": []
+  },
+  {
+   "name": "kkkk_telecom_01",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 14:11",
+   "last": "2026-12-31 14:11",
+   "served": []
+  },
+  {
+   "name": "1e_s.yx",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 14:29",
+   "last": "2026-12-31 14:29",
+   "served": []
+  },
+  {
+   "name": "oda581379",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 16:41",
+   "last": "2026-12-31 16:41",
+   "served": []
+  },
+  {
+   "name": "_eminwooo",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 16:41",
+   "last": "2026-12-31 16:41",
    "served": []
   }
  ]
