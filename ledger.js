@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2026-12-31 17:00",
+ "updated": "2026-12-31 22:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -542,6 +542,18 @@ window.LEDGER = {
    ],
    "first": "2026-12-29 01:36",
    "last": "2026-12-31 01:18",
+   "served": []
+  },
+  {
+   "name": "kkkk_telecom_01",
+   "visits": 2,
+   "comments": 2,
+   "reels": [
+    "DhmBGwIJ_7w",
+    "Dhg19X0xFGu"
+   ],
+   "first": "2026-12-31 14:11",
+   "last": "2026-12-31 17:47",
    "served": []
   },
   {
@@ -3416,17 +3428,6 @@ window.LEDGER = {
    "served": []
   },
   {
-   "name": "kkkk_telecom_01",
-   "visits": 1,
-   "comments": 1,
-   "reels": [
-    "DhmBGwIJ_7w"
-   ],
-   "first": "2026-12-31 14:11",
-   "last": "2026-12-31 14:11",
-   "served": []
-  },
-  {
    "name": "1e_s.yx",
    "visits": 1,
    "comments": 1,
@@ -3457,6 +3458,94 @@ window.LEDGER = {
    ],
    "first": "2026-12-31 16:41",
    "last": "2026-12-31 16:41",
+   "served": []
+  },
+  {
+   "name": "0_6_0_1gg",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "Dhk4UT3Jci5"
+   ],
+   "first": "2026-12-31 17:46",
+   "last": "2026-12-31 17:46",
+   "served": []
+  },
+  {
+   "name": "sesun_99",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 17:47",
+   "last": "2026-12-31 17:47",
+   "served": []
+  },
+  {
+   "name": "taehui_tataco4004",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 18:05",
+   "last": "2026-12-31 18:05",
+   "served": []
+  },
+  {
+   "name": "jshsojeixbkks",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 18:45",
+   "last": "2026-12-31 18:45",
+   "served": []
+  },
+  {
+   "name": "jang_hana97y",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 20:13",
+   "last": "2026-12-31 20:13",
+   "served": []
+  },
+  {
+   "name": "k_xg.on",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 20:19",
+   "last": "2026-12-31 20:19",
+   "served": []
+  },
+  {
+   "name": "namastaiichinisan",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 21:28",
+   "last": "2026-12-31 21:28",
+   "served": []
+  },
+  {
+   "name": "k1.men.241",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 21:45",
+   "last": "2026-12-31 21:45",
    "served": []
   }
  ]
