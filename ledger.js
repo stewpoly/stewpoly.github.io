@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2027-01-01 12:01",
+ "updated": "2027-01-01 17:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -3422,6 +3422,17 @@ window.LEDGER = {
    "served": []
   },
   {
+   "name": "leopard.330902",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2026-12-31 13:27",
+   "last": "2026-12-31 13:27",
+   "served": []
+  },
+  {
    "name": "taeparktaehyun",
    "visits": 1,
    "comments": 1,
@@ -3628,6 +3639,39 @@ window.LEDGER = {
    ],
    "first": "2027-01-01 11:59",
    "last": "2027-01-01 11:59",
+   "served": []
+  },
+  {
+   "name": "jellyfish.8108938",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2027-01-01 12:42",
+   "last": "2027-01-01 12:42",
+   "served": []
+  },
+  {
+   "name": "gleamkimart",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2027-01-01 13:03",
+   "last": "2027-01-01 13:03",
+   "served": []
+  },
+  {
+   "name": "name._mwo_.hajy",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2027-01-01 15:12",
+   "last": "2027-01-01 15:12",
    "served": []
   }
  ]
