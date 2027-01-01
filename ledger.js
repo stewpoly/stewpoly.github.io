@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2027-01-01 22:00",
+ "updated": "2027-01-02 07:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -136,6 +136,11 @@ window.LEDGER = {
    "code": "DhnSHTRu4Ll",
    "label": "Reel 27",
    "url": "https://www.instagram.com/reel/DhnSHTRu4Ll/"
+  },
+  {
+   "code": "DhqBWEbRd_4",
+   "label": "Reel 28",
+   "url": "https://www.instagram.com/reel/DhqBWEbRd_4/"
   }
  ],
  "guests": [
@@ -3683,6 +3688,28 @@ window.LEDGER = {
    ],
    "first": "2027-01-01 21:49",
    "last": "2027-01-01 21:49",
+   "served": []
+  },
+  {
+   "name": "j_0241",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhqBWEbRd_4"
+   ],
+   "first": "2027-01-01 23:51",
+   "last": "2027-01-01 23:51",
+   "served": []
+  },
+  {
+   "name": "ch4n_0617",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhqBWEbRd_4"
+   ],
+   "first": "2027-01-02 01:24",
+   "last": "2027-01-02 01:24",
    "served": []
   }
  ]

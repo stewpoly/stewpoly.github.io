@@ -1,18 +1,12 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.RAIL = {
- "updated": "2027-01-01 22:00",
- "reel": "https://www.instagram.com/reel/DhnSHTRu4Ll/",
+ "updated": "2027-01-02 07:00",
+ "reel": "https://www.instagram.com/reel/DhqBWEbRd_4/",
  "orders": [
   {
-   "id": "18367677385216819",
-   "username": "gimyujin64701",
-   "text": "무슨 똥이 인피니티 건틀렛 이냐?",
-   "likes": 6
-  },
-  {
-   "id": "18280575301305852",
-   "username": "leehajun2848",
-   "text": "지구 왜 멀쩡함 ㅋㅋㅋ",
+   "id": "18050584043846468",
+   "username": "ch4n_0617",
+   "text": "점소이 어디감?",
    "likes": 0
   }
  ]
