@@ -1,6 +1,6 @@
 // 자동 생성 파일 — 고치지 말고 data/ 아래 json을 고친 뒤 py -3 tools/build_site.py
 window.LEDGER = {
- "updated": "2027-01-01 17:00",
+ "updated": "2027-01-01 22:00",
  "reels": [
   {
    "code": "De87Vmwx57c",
@@ -3672,6 +3672,17 @@ window.LEDGER = {
    ],
    "first": "2027-01-01 15:12",
    "last": "2027-01-01 15:12",
+   "served": []
+  },
+  {
+   "name": "rnjsrbgur321",
+   "visits": 1,
+   "comments": 1,
+   "reels": [
+    "DhmBGwIJ_7w"
+   ],
+   "first": "2027-01-01 21:49",
+   "last": "2027-01-01 21:49",
    "served": []
   }
  ]
